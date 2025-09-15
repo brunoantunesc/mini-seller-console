@@ -69,12 +69,12 @@
 - Built with Vite
 
 ### Steps:
-  1. Clone the repository:
-    git clone https://github.com/brunoantunesc/mini-seller-console.git
-    cd mini-seller-console
-  2. Install dependencies:
-    npm install: Install all dependencies
-  3. Start the development server:
-    npm run dev: Starts the dev server.
-    
+  1. Clone the repository:  
+    git clone https://github.com/brunoantunesc/mini-seller-console.git  
+    cd mini-seller-console  
+  2. Install dependencies:  
+    npm install
+  3. Start the development server:  
+    npm run dev
+
   The app will be available at http://localhost:5173, which is the default Vite port
